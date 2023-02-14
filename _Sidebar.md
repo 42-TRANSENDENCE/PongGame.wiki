@@ -1,1 +1,1 @@
-side bar
+- [Home](https://github.com/42-TRANSENDENCE/PongGame/wiki)
