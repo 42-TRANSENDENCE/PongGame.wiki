@@ -1,3 +1,3 @@
 - [Home](https://github.com/42-TRANSENDENCE/PongGame/wiki)
 - [JavaScript](https://github.com/42-TRANSENDENCE/PongGame/wiki/JavaScript)
-- [JavaScript](https://github.com/42-TRANSENDENCE/PongGame/wiki/React)
+- [React](https://github.com/42-TRANSENDENCE/PongGame/wiki/React)
