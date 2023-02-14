@@ -1,3 +1,5 @@
-- [Home](https://github.com/42-TRANSENDENCE/PongGame/wiki)
-- [JavaScript](https://github.com/42-TRANSENDENCE/PongGame/wiki/JavaScript)
-- [React](https://github.com/42-TRANSENDENCE/PongGame/wiki/React)
+* [Home](https://github.com/42-TRANSENDENCE/PongGame/wiki)
+* [JavaScript](https://github.com/42-TRANSENDENCE/PongGame/wiki/JavaScript)
+  * Object
+    * keys()
+* [React](https://github.com/42-TRANSENDENCE/PongGame/wiki/React)
