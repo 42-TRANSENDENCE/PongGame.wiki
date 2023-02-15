@@ -17,3 +17,18 @@ root.render(<App />)
   &rarr; render()는 JSX(리액트 노드)들을 출력해주는 함수다.  
 
 > (앱이 SERVER-RENDERED라면 hydrateRoot()를 사용하라고 한다. &larr; *이거 나중에 알아봐야겠다.*).
+***
+# React onClick
+```
+<a 
+  href="/"
+  onClick{function (e) {
+    console.log(e);
+    debugger;
+    alert( 'Hi' );
+  }
+>
+  TITLE
+</a>
+```
+이렇게 a태그를 클릭 할 때, 실행할 함수를 만드는 과정에서 e라는 event객체가 전달된다.
