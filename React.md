@@ -46,3 +46,21 @@ React 컴포넌트는 state라는 개념을 통해 위 규칙을 위반하지 �
 ## React Event
 리액트에서는 JSX요소에 event_handler를 추가할 수 있는 기능이 있다.
 이벤트는 click, hover, form input에 focus하는 등의 동작에서 발생한다.
+### 기본동작 방지하기
+리액트에서는 이벤트의 기본 동작을 방지하기 위해서 preventDefault()함수를 명시적으로 호출해야 한다.
+```JavaScript
+function Form() {
+  function handleSubmit(e) {
+    e.preventDefault();
+    console.log('You clicked submit.');
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <button type="submit">Submit</button>
+    </form>
+  );
+}
+```
+여기서 ``e``는 함성 이벤트이고, React는 합성 이벤트를 W3C명세에 따라 정의하기 때문에, 브라우저 호환을 걱적할 필요가 없다. 
+합성 이벤트에 대한 자세한 내용은 [여기서](https://ko.reactjs.org/docs/events.html#supported-events) 확인 할 수 있다.
