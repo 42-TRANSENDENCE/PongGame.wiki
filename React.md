@@ -42,3 +42,7 @@ React 컴포넌트는 state라는 개념을 통해 위 규칙을 위반하지 �
 ```
 ```JavaScript
 ```
+
+## React Event
+리액트에서는 JSX요소에 event_handler를 추가할 수 있는 기능이 있다.
+이벤트는 click, hover, form input에 focus하는 등의 동작에서 발생한다.
