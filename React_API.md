@@ -1,5 +1,5 @@
 # ReactDOM
-## ReactDOM.creatRoot()
+## ReactDOM.createRoot()
 ```JavaScript
 const root = createRoot(domNode, options?)
 -----------------------------------------------
@@ -14,5 +14,6 @@ root.render(<App />)
 - root는 해당 노드에 대한 root를 생성하며 DOM에 대한 관리권한을 가져온다.  
   &rarr; Root는 React Virtual DOM tree의 최 상위 노드인 root노드를 의미한다.  
 - 이후에 root의 render()메서드를 이용하여 해당 DOM을 렌더링한다.  
-  &rarr; render()는 JSX(리액트 노드)들을 출력해주는 함수다.
-### 앱이 SERVER-RENDERED라면 hydrateRoot()를 사용하라고 한다. <- 이거 나중에 알아봐야겠다.  
+  &rarr; render()는 JSX(리액트 노드)들을 출력해주는 함수다.  
+
+> (앱이 SERVER-RENDERED라면 hydrateRoot()를 사용하라고 한다. &larr; *이거 나중에 알아봐야겠다.*).
