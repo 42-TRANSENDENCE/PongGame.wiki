@@ -35,14 +35,68 @@ function add2(a,b){
  함수 컴포넌트나 클래스 컴포넌트나 자체 props를 수정하면 안 된다.  
  유연한 React에 엄격한 한 가지 규칙이 있는데, '자신의 props를 다룰 때 순수함수처럼 동작해야한다.'라는 규칙이다.  
 React 컴포넌트는 state라는 개념을 통해 위 규칙을 위반하지 않고 작동한다.
-
+***
 ## State와 생명주기
+React에서 props와 state는 유사하지만 다르다. state는 외부에 비공개이며 컴포넌트에 의해서 완전하게 제어되는 속성이다.
+### 클래스 컴포넌트에 state 추가하기
 ```JavaScript
-
-```
+function Clock( props ) {
+  return {
+    <div>
+      <h1>Hello, world!</h1>
+    </div>
+  }
+}
+function tick() {
+  root.render(<Clock date={new Date()} />);
+}
+setInterval(tick, 1000);
+```  
+위와 같은 함수형 컴포넌트를 클래스형 컴포넌트로 변경하면서 props대신 state를 사용하도록 변경한다.
+###### Step1 함수에서 클래스로
+React.Component를 extend하는 class를 생성하고 render()메서드를 정의한다.
+그 다음 props를 this.props로 수정한다.
 ```JavaScript
-```
+class Clock extends React.Component {
+  render() {
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>It is {this.props.date.toLocaleTimeString()}.</h2>
+      </div>
+    );
+  }
+}
+```  
 
+###### Step2 클래스에 State 추가  
+1. props키워드를 state키워드로 수정
+2. Class의 생성자 추가
+3. <Clock /> 태그에서 전달하는 props인 date제거
+```JavaScript
+class Clock extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {date: new Date()};
+  }
+  render() {
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>It is {this.state.date.toLocaleTimeString()}.</h2>
+      </div>
+    );
+  }
+}
+root.render(<Clock />);
+```  
+###### Step3
+```JavaScript
+```  
+###### Step1
+```JavaScript
+```  
+***
 ## React Event
 리액트에서는 JSX요소에 event_handler를 추가할 수 있는 기능이 있다.
 이벤트는 click, hover, form input에 focus하는 등의 동작에서 발생한다.
